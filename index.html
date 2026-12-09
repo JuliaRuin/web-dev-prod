@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>HTML & CSS Guide</title>
+</head>
+
+<body id="top">
+    <header>
+        <nav class="main-nav">
+            <div class="logo-conteiner"><img src="img/logo.png" alt="logo" class="logo"></div>
+            <div class="page-name">
+                <h1>HTML & CSS GUIDE</h1>
+                <p>A beginners guide to getting started</p>
+            </div>
+            <div class="links"> <a href="#html-introduction" class="nav-link">HTML</a>
+                <a href="#css-introduction"" class=" nav-link">CSS</a>
+                <a href="#examples" class="nav-link">Examples</a>
+            </div>
+        </nav>
+    </header>
+
+
+    <section class="introduction">
+        <div class="main">
+            <div class="card card-introduction" id="html-introduction">
+                <div>
+                    <h2 class="navy">What is HTML?</h2>
+                    <p>
+                        <strong>HTML (HyperText Markup Language)</strong> defines the structure and meaning of web
+                        content using markup elements and attributes. Every standards-compliant page begins with a
+                        <code>&lt;!DOCTYPE html&gt;</code> declaration so browsers render the document in standards mode
+                        rather than quirks mode.
+                        </br>
+                        A standard document wraps metadata inside <code>&lt;head&gt;</code> (such as
+                        <code>&lt;title&gt;</code> and <code>&lt;meta&gt;</code> tags) and visible content inside
+                        <code>&lt;body&gt;</code>.
+                    </p>
+                </div>
+                <div class="card-image">
+                    <img src="img/HTML5-Logo-PNG-Symbol-for-Web-Development-Transparent.png" alt="HTML5 emblem"
+                        width="90" height="100">
+                </div>
+            </div>
+
+            <div class="card card-introduction" id="css-introduction">
+                <div>
+                    <h2 class="navy">What is CSS?</h2>
+                    <p>
+                        <strong>CSS (Cascading Style Sheets)</strong> controls visual presentation, layout, typography,
+                        colors,and spacing for HTML elements. Browsers apply styles based on cascade order, specificity,
+                        and inheritance.
+                        </br>
+                        CSS can be applied in three ways: <strong>external stylesheets</strong> (linked via
+                        <code>&lt;link rel="stylesheet"&gt;</code>), <strong>in-head styles</strong> (placed inside a
+                        <code>&lt;style&gt;</code> tag in <code>&lt;head&gt;</code>), and <span
+                            style="color: #0b3963; font-weight: bold;">inline CSS</span> (written directly on an element
+                        via the <code>style</code> attribute).
+                    </p>
+                </div>
+                <div class="card-image">
+                    <img src="img/CSS-Logo-PNG-Symbol-for-Web-Development-Transparent.png" alt="HTML5 emblem" width="90"
+                        height="100">
+                </div>
+            </div>
+        </div>
+
+        <aside class="sidebar" aria-label="Quicklinks">
+                <h2 class="navy">Quicklinks</h2>
+                <ul class="quicklinks-list">
+                    <li><a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">W3schools</a>
+                    </li>
+                    <li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN
+                            Webdocs</a>
+                    </li>
+                    <li><a href="#intro-html">Tutorial</a></li>
+                    <li><a href="https://www.sublimetext.com/" target="_blank" rel="noopener noreferrer">Sublime
+                            Text</a>
+                    </li>
+                    <li><a href="#css-examples">Link to FTP upload</a></li>
+                </ul>
+        </aside>
+    </section>
+
+
+    <section id="examples">
+        <div class="main">
+            <div class="card">
+                <h2 class="navy">HTML</h2>
+                <p>HTML uses paired opening and closing tags for most elements. Tags can have attributes that provide
+                    extra
+                    information, such as an image's <code>src</code> and <code>alt</code> text or a link's
+                    <code>href</code>.
+                </p>
+                </br>
+                <h3>Section</h3>
+                <figure>
+                    <img src="/img/section.png" alt="section" class="example-image">
+                    <figcaption>A <code>section</code> groups related content.</figcaption>
+                </figure>
+                </br>
+
+                <h3>DIV</h3>
+                <figure>
+                    <img src="/img/div.png" alt="div" class="example-image">
+                    <figcaption> A <code>div</code> is a generic block container, often used to
+                        group elements for styling.</figcaption>
+                </figure>
+                </br>
+                <h3>Heading</h3>
+                <div class="example-block">
+                     <div>
+                        <figure>
+                            <img src="/img/heading.png" alt="headings" class="example-image">
+                            <figcaption> Headings range from <code>h1</code> (most important) to <code>h6</code>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <h1>Heading 1</h1>
+                        <h2>Heading 2</h2>
+                        <h3>Heading 3</h3>
+                        <h4>Heading 4</h4>
+                        <h5>Heading 5</h5>
+                        <h6>Heading 6</h6>
+
+                    </div>
+                   
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
+    <footer>
+        <p>CIEFT &copy; copyright Yuliia Ruin 2026</p>
+    </footer>
+
+</body>
+
+</html>
