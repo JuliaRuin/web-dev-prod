@@ -8,24 +8,30 @@
     <title>HTML & CSS Guide</title>
 </head>
 
-<body id="top">
-    <header>
+<body>
+    <!-- Header-->
+    <header id="top">
         <nav class="main-nav">
+            <!-- Logo -->
             <div class="logo-conteiner"><img src="img/logo.png" alt="logo" class="logo"></div>
+            <!-- Header title -->
             <div class="page-name">
                 <h1>HTML & CSS GUIDE</h1>
                 <p>A beginners guide to getting started</p>
             </div>
+            <!-- Navigation link -->
             <div class="links"> <a href="#html-introduction" class="nav-link">HTML</a>
                 <a href="#css-introduction"" class=" nav-link">CSS</a>
-                <a href="#examples" class="nav-link">Examples</a>
+                <a href="#html-examples" class="nav-link">HTML Examples</a>
+                <a href="#css-examples" class="nav-link">CSS Examples</a>
             </div>
         </nav>
     </header>
 
-
+    <!-- Introduction section -->
     <section class="introduction">
         <div class="main">
+            <!-- HTML introduction -->
             <div class="card card-introduction" id="html-introduction">
                 <div>
                     <h2 class="navy">What is HTML?</h2>
@@ -46,6 +52,7 @@
                 </div>
             </div>
 
+            <!-- CSS introduction -->
             <div class="card card-introduction" id="css-introduction">
                 <div>
                     <h2 class="navy">What is CSS?</h2>
@@ -68,53 +75,59 @@
             </div>
         </div>
 
+        <!-- Side links -->
         <aside class="sidebar" aria-label="Quicklinks">
-                <h2 class="navy">Quicklinks</h2>
-                <ul class="quicklinks-list">
-                    <li><a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">W3schools</a>
-                    </li>
-                    <li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN
-                            Webdocs</a>
-                    </li>
-                    <li><a href="#intro-html">Tutorial</a></li>
-                    <li><a href="https://www.sublimetext.com/" target="_blank" rel="noopener noreferrer">Sublime
-                            Text</a>
-                    </li>
-                    <li><a href="https://juliaruin.github.io/web-dev-prod/">Link to FTP upload</a></li>
-                </ul>
+            <h2 class="navy">Quicklinks</h2>
+            <ul id="quicklinks-list">
+                <li><a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">W3schools</a>
+                </li>
+                <li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN
+                        Webdocs</a>
+                </li>
+                <li><a href="#intro-html">Tutorial</a></li>
+                <li><a href="https://www.sublimetext.com/" target="_blank" rel="noopener noreferrer">Sublime
+                        Text</a>
+                </li>
+                <li><a href="https://juliaruin.github.io/web-dev-prod/">Link to FTP upload</a></li>
+            </ul>
         </aside>
     </section>
 
-
+    <!-- Exaples section -->
     <section id="examples">
         <div class="main">
-            <div class="card">
+            <!-- HTML Examples -->
+            <div class="card" id="html-examples">
                 <h2 class="navy">HTML</h2>
                 <p>HTML uses paired opening and closing tags for most elements. Tags can have attributes that provide
-                    extra
-                    information, such as an image's <code>src</code> and <code>alt</code> text or a link's
+                    extra information, such as an image's <code>src</code> and <code>alt</code> text or a link's
                     <code>href</code>.
                 </p>
                 </br>
+
+                <!-- Section example -->
                 <h3>Section</h3>
                 <figure>
-                    <img src="/img/section.png" alt="section" class="example-image">
+                    <img src="img/section.png" alt="section" class="example-image">
                     <figcaption>A <code>section</code> groups related content.</figcaption>
                 </figure>
                 </br>
 
+                <!-- DIV example -->
                 <h3>DIV</h3>
                 <figure>
-                    <img src="/img/div.png" alt="div" class="example-image">
+                    <img src="img/div.png" alt="div" class="example-image">
                     <figcaption> A <code>div</code> is a generic block container, often used to
                         group elements for styling.</figcaption>
                 </figure>
                 </br>
+
+                <!-- Heading example-->
                 <h3>Heading</h3>
                 <div class="example-block">
-                     <div>
+                    <div>
                         <figure>
-                            <img src="/img/heading.png" alt="headings" class="example-image">
+                            <img src="img/heading.png" alt="headings" class="example-image">
                             <figcaption> Headings range from <code>h1</code> (most important) to <code>h6</code>
                             </figcaption>
                         </figure>
@@ -126,20 +139,706 @@
                         <h4>Heading 4</h4>
                         <h5>Heading 5</h5>
                         <h6>Heading 6</h6>
-
                     </div>
-                   
                 </div>
+                </br>
 
+                <!-- Paragraph -->
+                <h3>Paragraph</h3>
+                <figure>
+                    <img src="img/paragraph.png" alt="bold-text-example" class="example-image">
+                    <figcaption>
+                        <p>Example of paragraph tag</p>
+                    </figcaption>
+                </figure>
+                </br>
+
+                <!-- Formating -->
+                <h3>Formating</h3>
+                <figure>
+                    <img src="img/formating.png" alt="formating example" class="example-image">
+                    <figcaption>
+                        <p>Do not add blank lines, spaces, or indentations without a reason.</p>
+                        <p>For readability, add blank lines to separate large or logical code blocks.</p>
+                        <p>For readability, add two spaces of indentation. Do not use the tab key.</p>
+                    </figcaption>
+                </figure>
+                <br>
+
+                <!-- Unordered list example -->
+                <h3>Unordered list</h3>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/ul.png" alt="unordered-list" class="example-image">
+                            <figcaption>Example of unordrered list. An unordered list starts with the <code>ul</code>
+                                <br>
+                                Each list item starts with the <code>li</code> tag.
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <ul style="margin-left: 15px;">
+                            <li>Coffee</li>
+                            <li>Tea</li>
+                            <li>Milk</li>
+                        </ul>
+                    </div>
+                </div>
+                </br>
+
+                <!-- Ordered list example -->
+                <h3>Ordered list</h3>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/ol.png" alt="ordered-list" class="example-image">
+                            <figcaption>Example of ordered list. An ordered list starts with the <code>ol</code> <br>
+                                Each list item starts with the <code>li</code> tag.
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <ol style="margin-left: 15px;">
+                            <li>Coffee</li>
+                            <li>Tea</li>
+                            <li>Milk</li>
+                        </ol>
+                    </div>
+                </div>
+                <br>
+
+                <!-- Description list example -->
+                <h3>Description list</h3>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/dl.png" alt="description-list" class="example-image">
+                            <figcaption>A description list defines terms, and a description of each term. <br>
+                                The <code>dl</code> tag defines the description list,
+                                the <code>dt</code> tag defines the term (name), <br>
+                                and the <code>dd</code> tag describes each term.
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <dl>
+                            <dt>Coffee</dt>
+                            <dd>- black hot drink</dd>
+                            <dt>Milk</dt>
+                            <dd>- white cold drink</dd>
+                        </dl>
+                    </div>
+                </div>
+                <br>
+
+                <!-- Table example -->
+                <h3>Table</h3>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/table.png" alt="table" class="example-image">
+                            <figcaption> 
+                                <p><code>table</code> - Defines a table</p>
+                                <p><code>caption</code> - Defines a table caption</p>
+                                <p><code>tr</code> - Defines a row in a table</p>
+                                <p><code>th</code> - Defines a header cell in a table</p>
+                                <p><code>td</code> - Defines a cell in a table</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <table border="1" cellpadding="8">
+                            <caption>Student Details</caption>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Course</th>
+                                <th>Grade</th>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>Yuliia</td>
+                                <td>HTML</td>
+                                <td>28</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>James</td>
+                                <td>CSS</td>
+                                <td>27</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>David</td>
+                                <td>JavaScript</td>
+                                <td>27</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+                <br>
+
+                <!-- Form example -->
+                <h3>Form</h3>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/form.png" alt="form" class="example-image">
+                            <figcaption> 
+                                <p>The <code>form</code> element is used to create an HTML form for user input.</p>
+                                <p>The <code>input type="text"</code> defines a single-line input field for text input.</p>
+                                <p>The <code>label</code> tag defines a label for many form elements.</p>
+                                <p>The <code>input type="email"</code> is used for input fields that should contain an e-mail address.</p>
+                                <p>The <code>select</code> element is used to create a drop-down list.</p>
+                                <p>The <code>option</code> tag defines an option in a select list.</p>
+                                <p>The <code>input type="radio"</code> defines a radio button.</p>
+                                <p>The <code>input type="checkbox"</code> defines a checkbox.</p>
+                                <p>The <code>textarea</code> element defines a multi-line input field (a text area).</p>
+                                <p>The <code>input type="submit"</code> defines a button for submitting form data to a form-handler.</p>
+                                <p>The <code>input type="reset"</code> defines a reset button that will reset all form values to their default values.</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <form action="#" method="post">
+
+                            <label for="name">Full Name:</label><br>
+                            <input type="text" id="name" name="fullname" placeholder="Enter your name" required><br><br>
+
+                            <label for="email">Email:</label><br>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+
+                            <label for="course">Choose a course:</label><br>
+                            <select id="course" name="course">
+                                <option value="html">HTML</option>
+                                <option value="css">CSS</option>
+                                <option value="javascript">JavaScript</option>
+                            </select><br><br>
+
+                            <p>Select your gender:</p>
+
+                            <input type="radio" id="male" name="gender" value="male">
+                            <label for="male">Male</label>
+
+                            <input type="radio" id="female" name="gender" value="female">
+                            <label for="female">Female</label><br><br>
+
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <label for="terms">I agree to the terms and conditions.</label>
+                            <br><br>
+
+                            <label for="message">Message:</label><br>
+                            <textarea id="message" name="message" rows="4" cols="30" placeholder="Write your message">
+                                        </textarea><br><br>
+
+                            <button type="submit">Submit</button>
+                            <button type="reset">Reset</button>
+                        </form>
+                    </div>
+                </div>
+                <br>
+
+                <!-- Image example -->
+                <h3>Image</h3>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/image.png" alt="image" class="example-image">
+                            <figcaption>
+                                <code>img</code> element define an image. <br>
+                                <code>src</code> attribute define the URL of the image. <br>
+                                <code>alt</code> attribute define an alternate text for an image, if it cannot be
+                                displayed.<br>
+                                <code>width</code> and <code>height</code> attributes define the size of the image.<br>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <img src="https://placehold.co/300x150" alt="Example placeholder image" width="300"
+                            height="150">
+                    </div>
+                </div>
+                <br>
+
+                <!-- Hyperlink example -->
+                <h3>Hyperlink</h3>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/link.png" alt="link" class="example-image">
+                            <figcaption>
+                                <code>a</code> element define a link. <br>
+                                <code>href</code> attribute define the URL of the link. <br>
+                                <code>title</code> attribute define a text on hover for link.<br>
+                                <code>targert</code> attribute specifies where to open the linked document.<br>
+                                <code>_blank</code> value of <code>target</code> attribute. Opens the document in a new
+                                window or tab<br>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <p>
+                            Visit
+                            <a href="https://www.w3schools.com/" target="_blank" title="Learn HTML">
+                                W3Schools
+                            </a>
+                            to learn more about HTML.
+                        </p>
+                    </div>
+                </div>
+                <br>
+
+                <!-- Quotation example -->
+                <h3>Quotation</h3>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/quoatation.png" alt="quoatation" class="example-image">
+                            <figcaption>
+                                <code>q</code> tag defines a short inline quote.
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <p>WWF's goal is to: <q>Build a future where people live in harmony with nature.</q></p>
+                    </div>
+                </div>
+                <br>
+
+                <!-- Abbreviation example -->
+                <h3>Abbreviation</h3>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/abrreviation.png" alt="abbreviation" class="example-image">
+                            <figcaption>
+                                <code>abbr</code> tag defines an abbreviation or an acronym, like "HTML", "CSS", "Mr.",
+                                <br>
+                                "Dr.", "ASAP", "ATM".
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <p>HTML means <abbr title="HyperText Markup Language">HTML</abbr>.</p>
+                    </div>
+                </div>
+                <br>
+
+                <!-- Character Entities example -->
+                <h3>Character Entities</h3>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/entities.png" alt="entities" class="example-image">
+                            <figcaption>
+                                To add such symbols to an HTML page, you can use the entity name or <br>
+                                the entity number (a decimal or a hexadecimal reference) for the symbol.
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <p>Copyright: &copy;</p>
+                        <p>Registered trademark: &#8482;</p>
+                        <p>Euro symbol: &euro;</p>
+                        <p>Heart symbol: &#9829;</p>
+                    </div>
+                </div>
+                <br>
+            </div>
+
+            <!-- CSS examples -->
+            <div class="card" id="css-examples">
+                <h2 class="navy">CSS</h2>
+                <p>
+                    A CSS rule contains a selector and a declaration block. Each declaration has a property and a value,
+                    for example <code>p {color: red; }</code>.
+                </p>
+                <br>
+
+                <!-- Element selector example -->
+                <h3>Element selector</h3>
+                <figure>
+                    <img src="img/element.png" alt="element selector" class="example-image">
+                    <figcaption>
+                        The <code>element</code> selector selects HTML elements based on the element name.
+                    </figcaption>
+                </figure>
+                </br>
+
+                <!-- Class selector example -->
+                <h3>Class selector</h3>
+                <figure>
+                    <img src="img/class.png" alt="class selector" class="example-image">
+                    <figcaption>
+                        <p>The <code>class</code> selector selects HTML elements with a specific class attribute.</p>
+                        <p>To select elements with a specific class, write a period (.) character, followed by the class
+                            name.</p>
+                    </figcaption>
+                </figure>
+                </br>
+
+                <!-- ID selector example -->
+                <h3>ID selector</h3>
+                <figure>
+                    <img src="img/id.png" alt="id selector" class="example-image">
+                    <figcaption>
+                        <p>The <code>id</code> selector uses the id attribute of an HTML element to select a specific
+                            element.</p>
+                        <p>The id of an element is unique within a page, so the id selector is used to select one unique
+                            element!</p>
+                        <p>To select an element with a specific id, write a hash (#) character, followed by the id of
+                            the element.</p>
+                    </figcaption>
+                </figure>
+                </br>
+
+                <!-- Font properties example-->
+                <h3>Font properties</h3>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/font.png" alt="font properties" class="example-image">
+                            <figcaption>
+                                <p>The <code>font-family</code> property specifies the font for an element.</p>
+                                <p>The <code>font-size</code> property is used to specify the size of the text/font.</p>
+                                <p>The <code>font-weight</code> property specifies how thick or thin characters in text
+                                    should be displayed.</p>
+                                <p>The <code>font-style</code> property specifies the font style for a text..</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <p class="font-example">
+                            This text demonstrates font family, size, weight and style.
+                        </p>
+                    </div>
+                </div>
+                <br>
+
+                <!-- Text properties example -->
+                <h3>Text properties</h3>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/text.png" alt="text properties" class="example-image">
+                            <figcaption>
+                                <p>The <code>text-align</code> property is used to set the horizontal alignment of a
+                                    text.</p>
+                                <p>The <code>text-decoration</code> property is used to control the appearance of
+                                    decorative lines on text.</p>
+                                <p>The <code>text-transform</code> property is used to control the capitalization of
+                                    text in an element.</p>
+                                <p>The <code>text-indent</code> property is used to specify the indentation of the first
+                                    line in a text-block.</p>
+                                <p>The <code>line-height</code> property is used to specify the space between lines.</p>
+                                <p>The <code>letter-spacing</code> property is used to specify the space between the
+                                    characters in a text.</p>
+                                <p>The <code>word-spacing</code> property is used to specify the space between the words
+                                    in a text.</p>
+                                <p>The <code>color</code> property is used to set the color of the text.</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <p class="text-example">
+                            CSS provides several properties for controlling
+                            text alignment, decoration, spacing and formatting.
+                        </p>
+                    </div>
+                </div>
+                <br>
+
+                <!-- Background properties example -->
+                <h3>Background properties</h3>
+                <div class="example-block">
+                    <div class="background-example-color">
+                        <figure>
+                            <img src="img/background.png" alt="background properties" class="example-image">
+                            <figcaption>
+                                <p>The <code>background-color</code> property specifies the background color of an
+                                    element.</p>
+                                <p>The <code>background-image</code> property specifies an image to use as the
+                                    background of an element.</p>
+                                <p>The <code>background-repeat</code> property sets if/how a background image will be
+                                    repeated.</p>
+                                <p>The <code>background-position</code> property is used to set the starting position of
+                                    the background image.</p>
+                                <p>The <code>background-size</code> property specifies the size of the background
+                                    images.</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <div class="background-example">
+                            <h3>Background Image Example</h3>
+                            <p>Background image, position and size.</p>
+                        </div>
+                    </div>
+                </div>
+                <br>
+
+                <!-- Relative position properties example -->
+                <h3>Relative position properties</h3>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/relative.png" alt="relative position properties" class="example-image">
+                            <figcaption>
+                                <p>An element with <code>position: relative;</code> is positioned relative to its normal
+                                    position <br> in the document flow.</p>
+                                <p>Setting the top, right, bottom, and left properties will cause the element to be
+                                    adjusted <br> away from its normal position.</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <div class="position-box">
+                            Relative positioned element
+                        </div>
+
+                        <p class="clear">
+                            This paragraph appears after the positioned box.
+                        </p>
+                    </div>
+                </div>
+                <br>
+
+                <!-- Floating position properties example -->
+                <h3>Floating position properties</h3>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/float.png" alt="floating position properties" class="example-image">
+                            <figcaption>
+                                <p>The <code>float</code> property specifies how an element should float within its
+                                    container.</p>
+                                <p>The <code>float: left;</code> value indicates that an element should float to the
+                                    left within its container.</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <img class="float-image" src="https://placehold.co/100x100" alt="Sample floating image">
+                        <p>
+                            This paragraph wraps around the image because
+                            the image uses the CSS float property.
+                            Float can position elements to the left or right.
+                        </p>
+                        <div class="clear"></div>
+                    </div>
+                </div>
+                <br>
+
+                <!-- Border properties example -->
+                <h3>Border properties</h3>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/border.png" alt="border properties" class="example-image">
+                            <figcaption>
+                                <p>The <code>border</code> property is a shorthand property for the following individual
+                                    border properties:</p>
+                                <ul>
+                                    <li><code>border-width</code> - specifies the width of the four borders</li>
+                                    <li><code>border-style</code> (required) - specifies what kind of border to display.
+                                    </li>
+                                    <li><code>border-color</code> - is used to set the colour of the four borders.</li>
+                                </ul>
+                                <p>The <code>border-radius</code> property is used to add rounded borders to an element:
+                                </p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <div class="border-example">
+                            <p>This box demonstrates border style,
+                                border width, border colour and border radius.</p>
+                        </div>
+                    </div>
+                </div>
+                <br>
+
+                <!-- List styling properties examples -->
+                <h3>List styling properties</h3>
+
+                <h4>Unordered list</h4>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/ul-style.png" alt="unordered list style" class="example-image">
+                            <figcaption>
+                                <p>The <code>list-style-type: square;</code> property specifies the type of list-item
+                                    marker as squares in a list.</p>
+                                <p>The <code>list-style-position</code> property specifies the position of the list-item
+                                    markers (bullet points).</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <ul class="custom-list">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                    </div>
+                </div>
+                <br>
+
+                <h4>Ordered list</h4>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/ol-slyle.png" alt="ordered list style" class="example-image">
+                            <figcaption>
+                                <p>The <code>list-style-type: upper-roman;</code> property specifies the type of
+                                    list-item marker as roman numbers in a list.</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <ol class="custom-list">
+                            <li>Learn HTML</li>
+                            <li>Learn CSS</li>
+                            <li>Learn JavaScript</li>
+                        </ol>
+                    </div>
+                </div>
+                <br>
+
+                <!-- Measurement units examples -->
+                <h3>Measurement units</h3>
+                <h4>Pixel units</h4>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/pixel.png" alt="pixel units" class="example-image">
+                            <figcaption>
+                                <p>The <code>px</code> (pixels) are the most used absolute unit for screens (1px = 1/96th of
+                                    1in).</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <div class="unit-px">
+                            <p>Width: 200px</p>
+                        </div>
+                    </div>
+                </div>
+                <br>
+                <h4>Percent unit</h4>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/precent.png" alt="precent unit" class="example-image">
+                            <figcaption>
+                                <p>The <code>%</code> are relative to the size of the parent element.</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <div class="unit-percent">
+                            <p>Width: 50%</p>
+                        </div>
+                    </div>
+                </div>
+                <br>
+
+                <!-- Hyperlink states example -->
+                <h3>Four Hyperlink States</h3>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/hyperlink-states.png" alt="hyperlink states" class="example-image">
+                            <figcaption>
+                                <p>
+                                    Interactive pseudo-classes apply styles based on user interaction:
+                                </p>
+                                <ul>
+                                    <li>:link - Unvisited links</li>
+                                    <li>:visited - Visited links</li>
+                                    <li>:hover - When the mouse is over an element</li>
+                                    <li>:active - When an element is being activated</li>
+                                </ul>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <p>
+                            <a href="https://www.google.com" class="link">
+                                Visit Google
+                            </a>
+                        </p>
+
+                        <p>
+                            Move the mouse over the link, click it,
+                            and visit it to observe the different states.
+                        </p>
+                    </div>
+                </div>
+                <br>
+
+                <!-- Box model -->
+                <h3>Box Model</h3>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/box-model.png" alt="box model" class="example-image">
+                            <figcaption>
+                                <p>Explanation of the different parts (from innermost part to outermost part):</p>
+                                <ul>
+                                    <li>Content - The content of the box, where text and images appear</li>
+                                    <li>Padding - Clears an area around the content. The padding is transparent</li>
+                                    <li>Border - A border that goes around the padding and content</li>
+                                    <li>Margin - Clears an area outside the border. The margin is transparent</li>
+                                </ul>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <div class="box-model">
+                            <p>Content, padding, border and margin.</p>
+                        </div>
+                        <img src="img/boxmodel.png" alt="box model" width="300px">
+                    </div>
+                </div>
+                <br>
+
+                <!-- Display properties example -->
+                <h3>Display Property</h3>
+                <div class="example-block">
+                    <div>
+                        <figure>
+                            <img src="img/display.png" alt="display properties" class="example-image">
+                            <figcaption>
+                                <p>The display property is used to change the default display behaviour of HTML elements.
+                                </p>
+                                <p>Changing an inline element to a block element, or vice versa, can be useful for
+                                    making <br>
+                                    the page look a specific way, and still follow the web standards.</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <p>
+                            <span class="inline-example">First Box</span>
+                            <span class="inline-example">Second Box</span>
+                            <span class="inline-example">Third Box</span>
+                        </p>
+                    </div>
+                </div>
+                <br>
 
             </div>
+
         </div>
+
     </section>
 
-
-
-
+    <!-- Back to top button -->
     <a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
+
+    <!-- Footer -->
     <footer>
         <p>CIEFT &copy; copyright Yuliia Ruin 2026</p>
     </footer>
